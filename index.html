@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex CoachCRM - CRM SaaS Platform</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="All-in-one CRM SaaS application for Coaches, Consultants & Trainers. Features dashboard, lead pipelines, calendar schedulers, course builders and messaging.">
+  
+  <!-- Google Fonts: Inter & Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+  <div id="app">
+    <!-- Left panel: Sidebar -->
+    <div id="sidebar-container"></div>
+    
+    <!-- Right panel: Header + Content -->
+    <main id="main-content">
+      <!-- Top Header -->
+      <div id="header-container"></div>
+      
+      <!-- Dynamic Page Display -->
+      <div id="main-content-display" style="flex: 1; overflow: hidden; display: flex; flex-direction: column;"></div>
+    </main>
+  </div>
+
+  <!-- Lucide Vector Icons Library CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Chart.js Graphing Library CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- ES Module Application Entrypoint -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
